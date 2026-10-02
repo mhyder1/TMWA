@@ -4,6 +4,7 @@ export interface EventData {
   event: string;
   subEvent?: string;
   url?: string;
+  buyTicket?: boolean;
   email?: string;
 }
 
@@ -41,7 +42,7 @@ export const events: EventData[] = [
     title: "The Invisible Hijab: Living Your Inner Faith Outwardly, Pt 2",
     event:
       "A short, interactive seminar series diving into important topics that are often left unspoken in our communities.",
-      url: "https://pci.jotform.com/form/252273410627149"
+    url: "https://pci.jotform.com/form/252273410627149"
   },
   {
     date: "Jun 27",
@@ -63,12 +64,14 @@ export const events: EventData[] = [
   },
   {
     date: "Oct 10",
-    title: "Faith on the Go: Navigating Life as a Young Muslim",
+    title: "College Muslimah Meet-Up",
     event:
-      "Come learn & discuss ways of maintaining your Muslim identity in various spaces of life.",
-    subEvent: "For college-aged students.",
+      "A chance to meet new sisters, build lasting friendships, and strengthen our deen together.",
+    url: "https://pci.jotform.com/form/252273410627149",
+    subEvent: "Ages 13 - 25. Must RSVP to attend.",
+    buyTicket: false,
   },
-    {
+  {
     date: "Dec 21",
     title: "UMB Youth Empowerment Summit",
     event:

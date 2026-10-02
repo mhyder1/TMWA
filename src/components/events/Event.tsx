@@ -5,6 +5,7 @@ const Event = ({
   subEvent,
   url,
   email,
+  buyTicket = true,
 }: {
   date: string;
   title: string;
@@ -12,6 +13,7 @@ const Event = ({
   subEvent?: string;
   url?: string;
   email?: string;
+  buyTicket?: boolean;
 }) => {
   return (
     <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
@@ -28,7 +30,7 @@ const Event = ({
             target="_blank"
             class="d-inline-block mt-4 event-button"
           >
-            Buy Ticket
+            {buyTicket ? "Buy Ticket" : "Sign up"}
           </a>
         )}
         {email && (
