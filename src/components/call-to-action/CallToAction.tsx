@@ -1,8 +1,8 @@
+import { siteConfig } from "../../data/siteConfig";
+
 const CallToAction = () => {
   return (
     <section id="join" class="call-to-action section dark-background">
-      {/* <img src="/img/cta-bg.jpg" alt="" /> */}
-
       <div class="container">
         <div
           class="row justify-content-center"
@@ -19,11 +19,7 @@ const CallToAction = () => {
                 grow, uplift, and strengthen one another for the sake of Allah
                 (swt), we’d love to have you.
               </p>
-              <a
-                class="cta-btn"
-                href="https://pci.jotform.com/form/251694076213154"
-                target="_blank"
-              >
+              <a class="cta-btn" href={siteConfig.links.join} target="_blank">
                 Join Us
               </a>
             </div>

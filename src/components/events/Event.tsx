@@ -1,3 +1,5 @@
+import type { EventData } from "./eventData";
+
 const Event = ({
   date,
   title,
@@ -6,15 +8,7 @@ const Event = ({
   url,
   email,
   buyTicket = true,
-}: {
-  date: string;
-  title: string;
-  event: string;
-  subEvent?: string;
-  url?: string;
-  email?: string;
-  buyTicket?: boolean;
-}) => {
+}: EventData) => {
   return (
     <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
       <div class="service-item position-relative">
@@ -25,11 +19,7 @@ const Event = ({
         <p>{event}</p>
         {subEvent && <p>{subEvent}</p>}
         {url && (
-          <a
-            href={url}
-            target="_blank"
-            class="d-inline-block mt-4 event-button"
-          >
+          <a href={url} target="_blank" class="d-inline-block mt-4 event-button">
             {buyTicket ? "Buy Ticket" : "Sign up"}
           </a>
         )}

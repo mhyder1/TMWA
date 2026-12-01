@@ -8,8 +8,7 @@ const About = () => {
             data-aos="zoom-out"
             data-aos-delay="200"
           >
-            {/* <img src="/img/about.jpg" /> */}
-            <img src="/img/about.png" />
+            <img src="/img/about.png" alt="Triad Muslim Women Alliance" />
           </div>
 
           <div class="col-lg-7" data-aos="fade-up" data-aos-delay="100">
@@ -31,35 +30,6 @@ const About = () => {
                 engagement, fostering a strong sense of community and sisterhood
                 while contributing to the greater good.
               </p>
-              {/* <ul>
-                <li>
-                  <i class="bi bi-check-circle"></i>{" "}
-                  <span>Ullamco laboris nisi ut aliquip ex ea commo</span>
-                </li>
-                <li>
-                  <i class="bi bi-check-circle"></i>{" "}
-                  <span>Duis aute irure dolor in reprehenderit in</span>
-                </li>
-                <li>
-                  <i class="bi bi-check-circle"></i>{" "}
-                  <span>Ullamco laboris nisi ut aliquip ex ea</span>
-                </li>
-              </ul> */}
-              {/* <p>
-                Vitae autem velit excepturi fugit. Animi ad non. Eligendi et non
-                nesciunt suscipit repellendus porro in quo eveniet. Molestias in
-                maxime doloremque.
-              </p> */}
-
-              {/* <div class="watch-video d-flex align-items-center position-relative">
-                <i class="bi bi-play-circle"></i>
-                <a
-                  href="https://www.youtube.com/watch?v=Y7f98aduVJ8"
-                  class="glightbox stretched-link"
-                >
-                  Watch Video
-                </a>
-              </div> */}
             </div>
           </div>
         </div>

@@ -1,14 +1,10 @@
+import SectionTitle from "../shared/SectionTitle";
+import { siteConfig } from "../../data/siteConfig";
+
 const Scholarship = () => {
   return (
     <section id="scholarship" class="features section features-2">
-      {/* <!-- Section Title --> */}
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Scholarship</h2>
-        <p>
-          Apply for the 2026 TMWA Scholarship!
-        </p>
-      </div>
-      {/* <!-- End Section Title --> */}
+      <SectionTitle title="Scholarship" subtitle="Apply for the 2026 TMWA Scholarship!" />
 
       <div class="container">
         <div class="row gy-4 justify-content-between">
@@ -26,15 +22,14 @@ const Scholarship = () => {
             >
               <i class="bi bi-mortarboard flex-shrink-0"></i>
               <div>
-                <h4><a href="https://form.jotform.com/262326194320148" target="_blank">Apply Now</a></h4>
-                <p>
-                  The deadline to apply is December 5, 2026
-                </p>
+                <h4>
+                  <a href={siteConfig.links.scholarship} target="_blank">
+                    Apply Now
+                  </a>
+                </h4>
+                <p>The deadline to apply is December 5, 2026</p>
               </div>
             </div>
-            {/* <!-- End Features Item--> */}
-
-            {/* <!-- End Features Item--> */}
           </div>
         </div>
       </div>
