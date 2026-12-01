@@ -7,6 +7,8 @@ const Event = ({
   subEvent,
   url,
   email,
+  action,
+  instructions,
   buyTicket = true,
 }: EventData) => {
   return (
@@ -18,9 +20,14 @@ const Event = ({
         <h3>{title}</h3>
         <p>{event}</p>
         {subEvent && <p>{subEvent}</p>}
+        {instructions && <p>{instructions}</p>}
         {url && (
           <a href={url} target="_blank" class="d-inline-block mt-4 event-button">
-            {buyTicket ? "Buy Ticket" : "Sign up"}
+            {action === "register"
+              ? "Register here"
+              : buyTicket
+              ? "Buy Ticket"
+              : "Sign up"}
           </a>
         )}
         {email && (

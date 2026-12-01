@@ -35,7 +35,7 @@ const Team = () => {
             {committeeChairpersons.map(({ label, members }) => (
               <Fragment key={label}>
                 <li>
-                  <i class="bi bi-check-circle"></i>{" "}<span>{label}</span>
+                  <i class="bi bi-check-circle"></i> <span>{label}</span>
                 </li>
                 {members && members.length > 0 && (
                   <ul>

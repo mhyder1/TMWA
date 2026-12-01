@@ -31,7 +31,7 @@ export const committeeChairpersons: Committee[] = [
     members: ["Members: Khadija Pierce - Norfleet"],
   },
   { label: "Education: Robyn Abdusamad" },
-  { label: "Health & Wellness: Hudaa Hadiyah" },
+  { label: "Health & Wellness: Open" },
   { label: "Mentorships: Kimberly Harper" },
   {
     label:
