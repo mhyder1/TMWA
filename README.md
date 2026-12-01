@@ -23,12 +23,32 @@ src/
     heroData.ts               # Hero carousel slides
     teamData.ts               # Leadership team & committee chairpersons
     (events data lives in components/events/eventData.ts)
+  hooks/                      # Shared behavior hooks
+    useAOS.ts                 # Initializes AOS on-scroll animations
+    useScrolledBody.ts        # Toggles body.scrolled for the scrolled header
   components/
     header/  hero/  about/  events/  call-to-action/
     team/  scholarship/  contact/  footer/
+    scroll-top/ScrollTop.tsx  # Floating back-to-top button (React)
     shared/SectionTitle.tsx   # Reusable section heading block
     _archive/                 # Deactivated template sections kept for later use
 ```
+
+## Legacy runtime
+
+The original template's `public/js/main.js` has been **retired**. All behavior it
+provided for the current site now lives in Preact:
+
+| Behavior          | Where                                |
+|-------------------|--------------------------------------|
+| AOS animations    | `useAOS` hook (`src/hooks/useAOS.ts`) |
+| Scrolled header   | `useScrolledBody` hook                |
+| Scroll-top button | `ScrollTop` component                  |
+| Mobile nav toggle | `src/app.tsx` (`useEffect`)           |
+
+AOS is still loaded as a global via `public/vendor/aos/aos.js`; the other legacy
+vendor scripts (swiper, php-email-form, glightbox.js) and `public/js/main.js`
+were removed from `index.html`/the repo since nothing uses them.
 
 ## Archived template sections
 
