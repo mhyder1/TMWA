@@ -32,9 +32,13 @@ const App = () => {
     mobileNavToggleBtn?.addEventListener("click", mobileNavToggle);
 
     // light box gallery
-    GLightbox({
-      selector: ".glightbox",
-    });
+    try {
+      GLightbox({
+        selector: ".glightbox",
+      });
+    } catch (error) {
+      console.warn("[gallery] GLightbox failed to initialize:", error);
+    }
   }, []);
 
   return (

@@ -20,9 +20,14 @@ const AOS_OPTIONS: AOSOptions = {
  */
 const useAOS = () => {
   useEffect(() => {
-    const AOS = (window as unknown as { AOS?: { init: (o?: unknown) => void } }).AOS;
-    if (typeof AOS?.init === "function") {
-      AOS.init(AOS_OPTIONS);
+    try {
+      const AOS = (window as unknown as { AOS?: { init: (o?: unknown) => void } }).AOS;
+      if (typeof AOS?.init === "function") {
+        AOS.init(AOS_OPTIONS);
+      }
+    } catch (error) {
+      // AOS is a progressive enhancement; never let it block app rendering.
+      console.warn("[useAOS] Failed to initialize AOS:", error);
     }
   }, []);
 };
