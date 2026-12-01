@@ -23,7 +23,7 @@ const Hero = () => {
           <span
             class="carousel-control-prev-icon bi bi-chevron-left"
             aria-hidden="true"
-          ></span>
+          />
         </a>
 
         <a
@@ -35,7 +35,7 @@ const Hero = () => {
           <span
             class="carousel-control-next-icon bi bi-chevron-right"
             aria-hidden="true"
-          ></span>
+          />
         </a>
       </div>
 
@@ -43,23 +43,23 @@ const Hero = () => {
         class="hero-waves"
         xmlns="http://www.w3.org/2000/svg"
         xmlnsXlink="http://www.w3.org/1999/xlink"
-        viewBox="0 24 150 28 "
+        viewBox="0 24 150 28"
         preserveAspectRatio="none"
       >
         <defs>
           <path
             id="wave-path"
             d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z"
-          ></path>
+          />
         </defs>
         <g class="wave1">
-          <use xlinkHref="#wave-path" x="50" y="3"></use>
+          <use xlinkHref="#wave-path" x="50" y="3" />
         </g>
         <g class="wave2">
-          <use xlinkHref="#wave-path" x="50" y="0"></use>
+          <use xlinkHref="#wave-path" x="50" y="0" />
         </g>
         <g class="wave3">
-          <use xlinkHref="#wave-path" x="50" y="9"></use>
+          <use xlinkHref="#wave-path" x="50" y="9" />
         </g>
       </svg>
     </section>
